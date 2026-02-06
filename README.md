@@ -1,52 +1,81 @@
-# Project Nexus – AI Fusion Hackathon 2026
+# Project Nexus  
+### AI Fusion Hackathon 2026
 
-> **A unified, intelligent campus control room**  
-> Where AI transforms everyday student workflows into actionable intelligence.
+**Project Nexus** is a campus super-app prototype that transforms fragmented campus information into **structured, actionable intelligence** using automation and lightweight AI.
 
----
-
-## 🧠 Overview
-
-**Project Nexus** is a campus super-app prototype built for the **AI Fusion Hackathon 2026**.  
-It focuses on reducing student cognitive load by **automatically converting raw campus information into structured, actionable insights**.
-
-Instead of building isolated features, Project Nexus acts as a **central nervous system** for campus life — integrating authentication, academics, and AI-powered mail intelligence into one cohesive experience.
+Instead of acting as a dashboard of features, Nexus behaves like a **digital control room** for students — reducing cognitive load by automatically processing academic data and campus communications.
 
 ---
 
-## ✨ Core Features
+## 🧠 Core Idea
+
+Students are overwhelmed by:
+- long administrative emails
+- scattered academic information
+- missed deadlines
+
+Project Nexus solves this by:
+- authenticating users via OTP
+- understanding academic context (timetable)
+- **automatically summarising campus emails**
+- extracting urgency and deadlines
+- presenting insights instead of raw data
+
+---
+
+## ✨ Key Features
 
 ### 🔐 Authentication
 - Email-based OTP authentication
-- Lightweight, passwordless login flow
+- Passwordless, low-friction login
 - Session-based authorization
-- Designed for minimal friction and fast onboarding
 
 ---
 
-### 📅 Academic Timetable
-- Personalized timetable per user
-- Supports “next class” and schedule awareness
-- Designed to integrate with AI insights and reminders
+### 📅 Timetable
+- User-specific academic timetable
+- Enables schedule awareness
+- Designed to integrate with AI insights
 
 ---
 
-### 📧 AI Mail Intelligence (Core Highlight)
-An **automated mail summarisation pipeline** that:
-- Accepts raw campus email content
+### 📧 Automated Mail Summariser (Core Feature)
+- Accepts raw campus email text
 - Automatically processes it (no manual steps)
 - Produces:
-  - One-line summary
-  - Category (academic / urgent / event / other)
-  - Deadline (if detected)
-  - Urgency score
+  - short summary
+  - category (academic / urgent / event / other)
+  - deadline (if present)
+  - urgency score
 
-This transforms long administrative emails into **actionable intelligence**.
+This converts **information overload → clarity**.
 
 ---
 
-## 🤖 How the Mail Summariser Works
+## 🏗️ Tech Stack
 
-At its core, the mail system is **event-driven and automated**.
+### Frontend
+- **Next.js (App Router)**
+- **TypeScript**
+- **Tailwind CSS**
+- **Framer Motion**
+- Dark, control-room inspired UI
 
-### Conceptual Flow
+### Backend
+- Next.js API routes
+- Node.js runtime
+- Event-driven automation
+
+### AI Layer
+- Lightweight summarisation logic (fast, deterministic)
+- Architecture supports swapping in ML models later
+
+### Database
+- **PostgreSQL (NeonDB – serverless)**
+- UUID-based schema
+- User-scoped data ownership
+
+---
+
+## 🧩 System Architecture (High Level)
+
